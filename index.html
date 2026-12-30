@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portal Kajian Manhaj Salaf (Prototype)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Portal Kajian Manhaj Salaf</h1>
+      <p class="meta" id="source-status">Mode: Memuat data...</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search-input" type="search" placeholder="Cari judul atau ringkasan..." />
+      <select id="category-select">
+        <option value="Semua">Semua Kategori</option>
+        <option value="Aqidah">Aqidah</option>
+        <option value="Manhaj">Manhaj</option>
+        <option value="Adab & Fiqih">Adab & Fiqih</option>
+      </select>
+    </section>
+
+    <section id="articles-grid" class="grid"></section>
+
+    <section id="reader" class="reader" style="display:none; margin-top:20px;">
+      <button id="close-reader" type="button">Tutup</button>
+      <h2 id="reader-title"></h2>
+      <p class="meta" id="reader-meta"></p>
+      <div id="reader-content"></div>
+    </section>
+
+    <section class="ask-box" style="margin-top:24px;">
+      <h2>Kirim Pertanyaan Kajian</h2>
+      <form id="ask-form">
+        <input id="ask-name" type="text" placeholder="Nama (opsional)" />
+        <select id="ask-category">
+          <option value="Aqidah">Aqidah</option>
+          <option value="Manhaj">Manhaj</option>
+          <option value="Adab & Fiqih">Adab & Fiqih</option>
+        </select>
+        <textarea id="ask-question" rows="3" required placeholder="Tulis pertanyaan Anda..."></textarea>
+        <button type="submit">Kirim Pertanyaan</button>
+      </form>
+      <p class="meta" id="ask-status"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
